@@ -1,0 +1,27 @@
+{
+  "name": "sydney-events-platform-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "latest",
+    "bcryptjs": "^3.0.3",
+    "cheerio": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "express-session": "latest",
+    "mongoose": "latest",
+    "node-cron": "latest",
+    "passport": "latest",
+    "passport-google-oauth20": "latest",
+    "passport-local": "^1.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  }
+}
